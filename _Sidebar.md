@@ -18,10 +18,10 @@
         <li><a href="">Deinitialization</a></li>
         <li><a href="https://github.com/SEOMINJUUU/SwiftStudy/wiki/16.-Optional-Chaining">Optional Chaining ✔️</a></li>
         <li><a href="https://github.com/SEOMINJUUU/SwiftStudy/wiki/17.-Error-Handling">Error Handling ✔️</a></li>
-        <li><a href="">Concurrency ✔️</a></li>
+        <li><a href="https://github.com/SEOMINJUUU/SwiftStudy/wiki/18.-Concurrency">Concurrency ✔️</a></li>
         <li><a href="">Type Casting</a></li>
         <li><a href="">Nested Types</a></li>
-        <li><a href="">Extensions ✔️</a></li>
+        <li><a href="https://github.com/SEOMINJUUU/SwiftStudy/wiki/21.-Extensions">Extensions ✔️</a></li>
         <li><a href="">Protocols ✔️</a></li>
         <li><a href="">Generics ✔️</a></li>
         <li><a href="">Opaque Types</a></li>
