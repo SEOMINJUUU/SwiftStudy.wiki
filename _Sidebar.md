@@ -14,7 +14,7 @@
         <li><a href="">Methods</a></li>
         <li><a href="">Subscripts</a></li>
         <li><a href="https://github.com/SEOMINJUUU/SwiftStudy/wiki/13.-Inheritance">Inheritance ✔️</a></li>
-        <li><a href="">Initialization ✔️</a></li>
+        <li><a href="https://github.com/SEOMINJUUU/SwiftStudy/wiki/14.-Initialization">Initialization ✔️</a></li>
         <li><a href="">Deinitialization</a></li>
         <li><a href="https://github.com/SEOMINJUUU/SwiftStudy/wiki/16.-Optional-Chaining">Optional Chaining ✔️</a></li>
         <li><a href="https://github.com/SEOMINJUUU/SwiftStudy/wiki/17.-Error-Handling">Error Handling ✔️</a></li>
@@ -22,11 +22,11 @@
         <li><a href="">Type Casting</a></li>
         <li><a href="">Nested Types</a></li>
         <li><a href="https://github.com/SEOMINJUUU/SwiftStudy/wiki/21.-Extensions">Extensions ✔️</a></li>
-        <li><a href="">Protocols ✔️</a></li>
-        <li><a href="">Generics ✔️</a></li>
+        <li><a href="https://github.com/SEOMINJUUU/SwiftStudy/wiki/22.-Protocols">Protocols ✔️</a></li>
+        <li><a href="https://github.com/SEOMINJUUU/SwiftStudy/wiki/23.-Generics">Generics ✔️</a></li>
         <li><a href="">Opaque Types</a></li>
         <li><a href="">Automatic Reference Counting ✔️</a></li>
-        <li><a href="">Memory Safety ✔️</a></li>
-        <li><a href="">Access Control ✔️</a></li>
+        <li><a href="https://github.com/SEOMINJUUU/SwiftStudy/wiki/26.-Memory-Safety">Memory Safety ✔️</a></li>
+        <li><a href="https://github.com/SEOMINJUUU/SwiftStudy/wiki/27.-Access-Control">Access Control ✔️</a></li>
         <li><a href="">Advanced Operators</a></li>
     </ul>
